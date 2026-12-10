@@ -1,0 +1,18 @@
+{
+  "comparator-verdict.txt": {
+    "archival_sha256": "5539deffc7a278276fb0fddba5ff073e900601caa1cc4a5fedafc5305ce60ea9",
+    "selection": "Selected verdict lines, excluding paths, dependency build noise and source metadata."
+  },
+  "axioms.txt": {
+    "archival_sha256": "2542d476c1b53b6945238472f50d22a89e82a9feab5fc37433a3f6dd3210988c",
+    "selection": "Selected verdict lines, excluding paths, dependency build noise and source metadata."
+  },
+  "initial-verdict.txt": {
+    "archival_sha256": "ac214dd34845a5dd792c0b6dd609c62b686ccabf933eb108780d28c3c3d46b7f",
+    "selection": "Selected verdict lines, excluding paths, dependency build noise and source metadata."
+  },
+  "build-and-regressions.txt": {
+    "archival_sha256": "c65227fe451fde6e3021150b4b5918ba2c4264135606927d5bdf03bedcd827f4",
+    "selection": "Selected verdict lines, excluding paths, dependency build noise and source metadata."
+  }
+}

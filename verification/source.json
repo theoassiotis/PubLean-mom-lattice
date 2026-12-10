@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "paper": {
+    "title": "Moments of moments of characteristic polynomials of random unitary matrices and lattice point counts",
+    "arxiv": "1905.06072v2",
+    "date": "2020-02-15",
+    "url": "https://arxiv.org/abs/1905.06072v2",
+    "html_sha256": "c32e2ed3edc122a002c5e4fd3d18706879c09b0afaeb2c70f76e5eb80a5ce014"
+  },
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "lean_commit": "c9afcddf514a6772bd4d649f7cfc04eff0b9f15e",
+  "external_packages": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "625d8914199bc567cca9b91f90e8e5afafa5ae51"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "c2d7840c65673533e15b499f25beecdc6227f7d8"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "9d39f9bb0c30aa2f6200808805ff16e6ce950890"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "b3cc36c295aa5e3e3c0197b09a6556298e710447"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "17137fad38a2cc782ff00b323a13c3a991d085ab"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "cbdde3aa2665915fb286c48bcd4cdf885c629511"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "6d26f8bb4b2bb78f929ad160feac508866821316"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "4453b52d2468f4c346a8711d728c0742e7483c9b"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "34d2efffcb6dc8d5f3537cf6a7f88bfaa999ec49"
+    }
+  ],
+  "bundled_sources": [
+    {
+      "name": "QICLean",
+      "path": "vendor/QICLean",
+      "upstream": "https://github.com/LionSR/QICLean",
+      "revision": "603fc408b9f4c2a50f2475e1e44843fdc0a9c0ac",
+      "modules": 71,
+      "modifications": [
+        "Representation/WeylCharacter.lean retains set_option backward.isDefEq.respectTransparency true."
+      ]
+    }
+  ],
+  "mathematical_source_sha256": "68558e044898624ed015ff1d9bfcd272f187cfd5817e30034eb7056e3d3187cf"
+}

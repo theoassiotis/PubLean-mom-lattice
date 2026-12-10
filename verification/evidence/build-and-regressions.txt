@@ -1,0 +1,3 @@
+Build completed successfully (7640 jobs).
+Section 4 exact checks: 2870 coordinate cells, 140 selected rows, 285 spline-volume cases passed
+Hankel/Painleve exact Taylor checks: sizes 1–4, degrees 0–6 passed

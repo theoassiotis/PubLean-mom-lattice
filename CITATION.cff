@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+type: software
+license: Apache-2.0
+title: "Moments of moments and lattice point counts: Lean formalisation"
+authors:
+  - family-names: Assiotis
+  - family-names: Keating
+preferred-citation:
+  type: article
+  title: "Moments of moments of characteristic polynomials of random unitary matrices and lattice point counts"
+  authors:
+    - family-names: Assiotis
+    - family-names: Keating
+  year: 2020
+  url: "https://arxiv.org/abs/1905.06072v2"

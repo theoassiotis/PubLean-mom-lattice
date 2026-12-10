@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Moments.ComparatorChecks.main_asymptotic",
+    "Moments.ComparatorChecks.moment_tableaux",
+    "Moments.ComparatorChecks.moment_patterns",
+    "Moments.ComparatorChecks.moment_arrays",
+    "Moments.ComparatorChecks.coordinate_bijection",
+    "Moments.ComparatorChecks.pattern_array_count",
+    "Moments.ComparatorChecks.paper_constraints_forward",
+    "Moments.ComparatorChecks.paper_constraints_backward",
+    "Moments.ComparatorChecks.paper_even_middle",
+    "Moments.ComparatorChecks.paper_one_constraints_vacuous",
+    "Moments.ComparatorChecks.paper_top_row_constraint",
+    "Moments.ComparatorChecks.paper_last_block_constraint",
+    "Moments.ComparatorChecks.lattice_count",
+    "Moments.ComparatorChecks.lattice_error",
+    "Moments.ComparatorChecks.even_coefficient",
+    "Moments.ComparatorChecks.block_coefficient",
+    "Moments.ComparatorChecks.interior_coefficient",
+    "Moments.ComparatorChecks.spline_coefficient",
+    "Moments.ComparatorChecks.cube_coefficient",
+    "Moments.ComparatorChecks.gt_vandermonde",
+    "Moments.ComparatorChecks.trapezoid_splines",
+    "Moments.ComparatorChecks.fourier_coefficient",
+    "Moments.ComparatorChecks.hankel_entries",
+    "Moments.ComparatorChecks.painleve_complex",
+    "Moments.ComparatorChecks.painleve_real",
+    "Moments.ComparatorChecks.fourier_absolute_integrability"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

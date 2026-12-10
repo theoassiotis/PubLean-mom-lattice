@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "Moments.ComparatorChecks.main_asymptotic",
+      "signature": "theorem main_asymptotic (k β : ℕ) (hk : 0 < k) (hβ : 0 < β) :\n    0 < Lattice.leadingCoefficient k β hβ ∧\n    (fun N : ℕ => Analytic.moment N k β -\n      Lattice.leadingCoefficient k β hβ * (N : ℝ) ^ (k^2 * β^2 - k + 1))\n      =O[atTop] (fun N : ℕ => (N : ℝ) ^ (k^2 * β^2 - k))",
+      "signature_token_sha256": "e524aeac8c78b352693544d181c6656f18b9c99d24b1209e87644efcb6d2d417",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.moment_tableaux",
+      "signature": "theorem moment_tableaux (N k β : ℕ) (hβ : 0 < β) :\n    Analytic.moment N k β = (Nat.card (Tableaux.ContentRect N k β) : ℝ)",
+      "signature_token_sha256": "aef3346a0cc6367d8e3f12076d801b34fe9122d6f7cf6c6ee1bf9a3bcbb9ec61",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.moment_patterns",
+      "signature": "theorem moment_patterns (N k β : ℕ) (hβ : 0 < β) :\n    Analytic.moment N k β = (Nat.card (GT N k β) : ℝ)",
+      "signature_token_sha256": "e8abf06f10d83acdf07bc3056c37f16ab827afb9d65aa3b065328b9bbd1fc7ea",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.moment_arrays",
+      "signature": "theorem moment_arrays (N k β : ℕ) (hβ : 0 < β) :\n    Analytic.moment N k β = (Nat.card (Arrays N k β) : ℝ)",
+      "signature_token_sha256": "4340caea30ae01dc6ad413e3d27daf74e6222c8ee48aac51ac0123d9df0ca269",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.coordinate_bijection",
+      "signature": "theorem coordinate_bijection (N k β : ℕ) :\n    ∃ e : GT N k β ≃ Arrays N k β,\n      (∀ p, (e p).val.val = extract ((k : ℤ) * β) p.val.val) ∧\n      (∀ x, (e.symm x).val.val = restore ((k : ℤ) * β) N x.val.val)",
+      "signature_token_sha256": "1ac0bab0e6b10048d64a1b51846f23ee8f5793935aa6d2f10126725c2c60c4b2",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.pattern_array_count",
+      "signature": "theorem pattern_array_count (N k β : ℕ) :\n    Nat.card (GT N k β) = Nat.card (Arrays N k β)",
+      "signature_token_sha256": "795c873621e1a57ceae1653f3634c6ecdccf9b5ca8592931c694ee6d4057b52f",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.paper_constraints_forward",
+      "signature": "theorem paper_constraints_forward (N k β : ℕ) (p : GT N k β) :\n    ∀ l : ℕ, 1 ≤ l → l ≤ k/2 →\n      northwest (extract (k*β) p.val.val) (2*l*β) = (l*β*N : ℕ) ∧\n      southeast (k*β) (extract (k*β) p.val.val) (2*l*β) = (l*β*N : ℕ)",
+      "signature_token_sha256": "7edde60b6b921ae1517f1e4ed7bbe6105c433be80602298329ee1716aee5f0e8",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.paper_constraints_backward",
+      "signature": "theorem paper_constraints_backward (N k β : ℕ) (x : Arrays N k β) :\n    ∀ j : ℕ, 1 ≤ j → j ≤ k →\n      rowSum (restore (k*β) N x.val.val) (2*j*β) = (N*j*β : ℕ)",
+      "signature_token_sha256": "a8f540ecbc44edf335a09370d3a8fa17d99cdc43d43d1f462788c7f08074e9a5",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.paper_even_middle",
+      "signature": "theorem paper_even_middle (k β : ℕ) (hk : Even k) (x : Data) :\n    northwest x (2*((k/2:ℕ):ℤ)*β) = southeast (k*β) x (2*((k/2:ℕ):ℤ)*β)",
+      "signature_token_sha256": "2454857b006dfb849982091fdfbf73da28822085db23dbc7749d0136d81159f0",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.paper_one_constraints_vacuous",
+      "signature": "theorem paper_one_constraints_vacuous (N β : ℕ) (x : Data) :\n    ∀ l : ℕ, 1 ≤ l → l ≤ 1/2 →\n      northwest x (2*l*β) = (l*β*N : ℕ) ∧\n      southeast (1*β) x (2*l*β) = (l*β*N : ℕ)",
+      "signature_token_sha256": "d6ce1b302901a1e8756dae3ddf28277f6f149a621d01974e51d5a39897c6a27b",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.paper_top_row_constraint",
+      "signature": "theorem paper_top_row_constraint (N k β : ℕ) (p : Pattern ((k : ℤ) * β) N) :\n    rowSum p.val (2 * (k : ℤ) * β) = (N * k * β : ℕ)",
+      "signature_token_sha256": "9e79eec9866efe428fd4e98273691f2685e7abe3c1fed89e394e2bde14d7cbc5",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.paper_last_block_constraint",
+      "signature": "theorem paper_last_block_constraint (N k β : ℕ) (hk : 0 < k)\n    (T : Tableaux.Rect (k * β) N)\n    (h : ∀ j : Fin k, j.val + 1 < k →\n      T.blockContent (2 * j.val * β) (2 * (j.val + 1) * β) = N * β) :\n    T.blockContent (2 * (k - 1) * β) (2 * k * β) = N * β",
+      "signature_token_sha256": "75ad1b8c03628911828f3b4aca42f5ffa2e8c6a56dd554e0dc6d939a3332f77f",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.lattice_count",
+      "signature": "theorem lattice_count (N k β : ℕ) (hN : 0 < N) (hβ : 0 < β) :\n    Nat.card (Arrays N k β) =\n      Nat.card {z : Lattice.Free k β hβ → ℤ //\n        (fun i => (z i : ℝ)) ∈ (N : ℝ) • Lattice.region k β hβ}",
+      "signature_token_sha256": "568b14059ae61d25181c0e867d25c00a9201ee8b374ef512c711d939a3c99522",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.lattice_error",
+      "signature": "theorem lattice_error (k β : ℕ) (hk : 0 < k) (hβ : 0 < β) :\n    (fun N : ℕ => (Nat.card {z : Lattice.Free k β hβ → ℤ //\n      (fun i => (z i : ℝ)) ∈ (N : ℝ) • Lattice.region k β hβ} : ℝ) -\n      (volume ((N : ℝ) • Lattice.region k β hβ)).toReal)\n      =O[atTop] (fun N : ℕ => (N : ℝ) ^ (k^2 * β^2 - k))",
+      "signature_token_sha256": "68666e52674d2c4ef30c45dd72e67e651dee436e5ff33a019987ef0dfee02aba",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.even_coefficient",
+      "signature": "theorem even_coefficient (l β : ℕ) (hβ : 0<β) :\n    Lattice.leadingCoefficient (2*l) β hβ =\n      ∫ a : CutRows (2*l) β hβ,\n        if (∀ s,UnitChamber (a s)) then ∏ b : Fin (2*l),evenBlockKernel l β hβ a b else 0\n        ∂Measure.pi (fun s => chainRowMeasure (2*l) β hβ\n          (Chain.cutLevel (2*l) (2*β) (by omega) s))",
+      "signature_token_sha256": "cfbad4d64398542da8995ce19de44b9e568cb25bbad2ea04f910769a00f2b1b2",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.block_coefficient",
+      "signature": "theorem block_coefficient (k β : ℕ) (hβ : 0<β) :\n    Lattice.leadingCoefficient k β hβ =\n      ∫ a : CutRows k β hβ,\n        if (∀ s,UnitChamber (a s)) then ∏ b : Fin k,gtBlockKernel k β hβ a b else 0\n        ∂Measure.pi (fun s => chainRowMeasure k β hβ (Chain.cutLevel k (2*β) (by omega) s))",
+      "signature_token_sha256": "d02802bac86e2145a8dcaa98a2549da7cd87b68b0e37d0eef30f54380319ebbb",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.interior_coefficient",
+      "signature": "theorem interior_coefficient (k β : ℕ) (hβ : 0 < β) :\n    Lattice.leadingCoefficient k β hβ =\n      ∫ a : CutRows k β hβ,\n        if (∀ s,a s ∈ interior {y | UnitChamber y}) then ∏ b : Fin k,gtBlockKernel k β hβ a b else 0\n        ∂Measure.pi (fun s => chainRowMeasure k β hβ (Chain.cutLevel k (2*β) (by omega) s))",
+      "signature_token_sha256": "7f4918350114e752e8cc4c326a07aed51a1e77d9f4bcf50abc891174b02d6194",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.spline_coefficient",
+      "signature": "theorem spline_coefficient (k β : ℕ) (hβ : 0<β) :\n    Lattice.leadingCoefficient k β hβ =\n      ∫ a : CutRows k β hβ,\n        if (∀ s,UnitChamber (a s)) then ∏ b : Fin k,splineBlockKernel k β hβ a b else 0\n        ∂Measure.pi (fun s => chainRowMeasure k β hβ\n          (Chain.cutLevel k (2*β) (Nat.mul_pos (Nat.succ_pos 1) hβ) s))",
+      "signature_token_sha256": "5da41ab926fb830b0fa9cd823f3b5056c23dca8e95f30d151d9f0742e8f80801",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.cube_coefficient",
+      "signature": "theorem cube_coefficient (β : ℕ) (hβ : 0<β) :\n    Lattice.leadingCoefficient 2 β hβ=\n      (∫ z : Row ((2*β-1)+1),cubeVandermonde ((2*β-1)+1) z\n        ∂sumMeasure (2*β-1) (β:ℝ)) /\n          ((((2*β-1)+1).factorial:ℝ)*(gtNormalizer ((2*β-1)+1))^2)",
+      "signature_token_sha256": "0259295b6978c5f0bc20fada7a3158d415c94c18a56e93f0689fb522d5449e57",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.gt_vandermonde",
+      "signature": "theorem gt_vandermonde {n : ℕ} (z : Row (n + 1)) (hz : Chamber z) :\n    gtVolume z = (Matrix.vandermonde z).det /\n      (∏ j : Fin (n + 1), (j.val.factorial : ℝ))",
+      "signature_token_sha256": "3f5e91de05e0af859d1eafa6e4479ced0f98dcdb538a0b2dc07032227280b701",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.trapezoid_splines",
+      "signature": "theorem trapezoid_splines {m d : ℕ} (hm : 0<m) (z : Row (m+(d+1)+1)) (hz : StrictMono z)\n    (a : Row m) (ha : Chamber a) :\n    trapezoidVolume (m := m) (d := d+1) z a =\n      spanProduct z (d+2)/(((d+2).factorial : ℝ)^m *\n          ∏ j : Fin (d+2), (j.val.factorial : ℝ))*\n        Matrix.det (fun i j : Fin m => bSpline\n          (fun k : Fin (d+3) => z ⟨i.val+k.val,by have := i.isLt; have := k.isLt; omega⟩) (a j))",
+      "signature_token_sha256": "836f8b29b4aceaa074afb7a5ae42b624d70a3c058a205d8f0115ae860e380a07",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.fourier_coefficient",
+      "signature": "theorem fourier_coefficient (β : ℕ) (hβ : 0<β) :\n    (Lattice.leadingCoefficient 2 β hβ:ℂ)=\n      (∫ u : ℝ,Complex.exp ((((2 * Real.pi * u : ℝ) : ℂ) * Complex.I)*(β:ℂ))*\n        Hankel.hankelDet (2*β) ((((2 * Real.pi * u : ℝ) : ℂ) * Complex.I))) /\n          (gtNormalizer (2*β):ℂ)^2",
+      "signature_token_sha256": "321c69a020e1399c7a516158316c59f374fd91b1faf020f9f3b31eac0b2e21d3",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.hankel_entries",
+      "signature": "theorem hankel_entries (n : ℕ) (t : ℂ) :\n    hankelDet n t=Matrix.det (fun i j : Fin n =>\n      iteratedDeriv ((i.val+1)+(j.val+1)-2) g t)",
+      "signature_token_sha256": "116107ff4a69da6d698fea50da5bea6f1d826f6a1ac2bdaa005e5fbd56403bc0",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.painleve_complex",
+      "signature": "theorem painleve_complex (β : ℕ) (hβ : 0<β) (t : ℂ) (hd : hankelDet (2*β) t≠0) :\n    (t*deriv (deriv (sigma (2*β))) t)^2=\n      (sigma (2*β) t+(4*(β:ℂ)-t)*deriv (sigma (2*β)) t)^2-\n        4*(deriv (sigma (2*β)) t)^2*\n          ((2*(β:ℂ))^2-sigma (2*β) t+t*deriv (sigma (2*β)) t)",
+      "signature_token_sha256": "388290005f8dec9785e94dea9e5297e44a201ce755ca5482115dfa2a81745566",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.painleve_real",
+      "signature": "theorem painleve_real (β : ℕ) (hβ : 0 < β) (t : ℝ) :\n    ((t : ℂ) * deriv (deriv (sigma (2 * β))) (t : ℂ))^2 =\n      (sigma (2 * β) (t : ℂ) + (4 * (β : ℂ) - (t : ℂ)) *\n        deriv (sigma (2 * β)) (t : ℂ))^2 -\n      4 * (deriv (sigma (2 * β)) (t : ℂ))^2 *\n        ((2 * (β : ℂ))^2 - sigma (2 * β) (t : ℂ) +\n          (t : ℂ) * deriv (sigma (2 * β)) (t : ℂ))",
+      "signature_token_sha256": "7a8f87e6cc57eff1b448e08921217f50f2a954744d745c81d7312b29cbbce988",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Moments.ComparatorChecks.fourier_absolute_integrability",
+      "signature": "theorem fourier_absolute_integrability (β : ℕ) (hβ : 0 < β) :\n    Integrable (fun u : ℝ =>\n      Complex.exp (fourierParameter u * (β : ℂ)) * hankelDet (2 * β) (fourierParameter u))",
+      "signature_token_sha256": "b088e2a1db59c0eae2674b4ee01de049a8241d8ab14d66e76cd694cbb6644b25",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "defining_sources": [
+    "Moments/Basic.lean",
+    "Moments/UnitaryMoments.lean",
+    "Moments/RealRegions.lean",
+    "Moments/Section4Coefficient.lean",
+    "Moments/KernelBoundary.lean"
+  ]
+}
