@@ -1,0 +1,33 @@
+Source commit 03148ad1a16e13b3b4cf64d620fe4cb252ca0fd4
+Commands: lake build Solution; lake env lean verification/Check.lean
+Both exit statuses: 0
+Build completed successfully (7624 jobs).
+'Moments.ComparatorChecks.main_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.moment_tableaux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.moment_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.moment_arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.coordinate_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.pattern_array_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.paper_constraints_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.paper_constraints_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.paper_even_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.paper_one_constraints_vacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.paper_top_row_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.paper_last_block_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.lattice_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.lattice_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.even_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.block_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.interior_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.spline_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.cube_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.gt_vandermonde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.trapezoid_splines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.fourier_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.hankel_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.painleve_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.painleve_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.ComparatorChecks.fourier_absolute_integrability' depends on axioms: [propext, Classical.choice, Quot.sound]
+Command: lake build Moments.Checks Moments.MainChecks Moments.Section4Checks
+Exit status: 0
+Build completed successfully (7639 jobs).

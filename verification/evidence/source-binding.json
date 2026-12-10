@@ -20,7 +20,12 @@
   "historical_configuration_sha256": "b3f00ae7360d3d42fa5a1ad01ece35ee4fb87566e213268208b3a1ea7144a697",
   "historically_checked_compiler": "c9afcddf514a6772bd4d649f7cfc04eff0b9f15e",
   "dependency_manifest_sha256": "fbc01a45d59eb911768337f9c6730baed97d4e98f39ecc2687ea10c752f37b36",
-  "current_layout_clean_build": "not performed",
+  "current_layout_clean_build": {
+    "source_commit": "03148ad1a16e13b3b4cf64d620fe4cb252ca0fd4",
+    "date": "2026-12-10",
+    "result": "passed",
+    "evidence": "clean-build-2026-12-10.json"
+  },
   "comparison_method": "Nested-comment and string-aware lexical token comparison. Byte-for-byte comparison of toolchain, manifest and original Comparator configuration.",
   "sources": {
     "Moments.lean": "26356ef9ea997ec1af0f9f9253c663f798f2467dd26a807ab8ced5cbe96ed197",
